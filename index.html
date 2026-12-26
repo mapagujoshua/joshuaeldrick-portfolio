@@ -1,158 +1,244 @@
 <!DOCTYPE html>
 <html lang="en" class="cvok">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Portfolio of Joshua Eldrick Mapagu, BSIT student at National University building mobile and web apps.">
-<title>Joshua Eldrick Mapagu | Mobile and Web Developer</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description"
+    content="Portfolio of Joshua Eldrick Mapagu, BSIT student at National University building mobile and web apps.">
+  <title>Joshua Eldrick Mapagu | Mobile and Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-<header>
-  <div class="wrap">
-    <a class="logo" href="#home">Joshua Mapagu</a>
-    <nav aria-label="Main" id="mainNav">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#certificates">Certificates</a>
-      <a href="#stack">Tech stack</a>
-      <a href="#contact">Contact</a>
-      <button class="cv" id="cvMenu" type="button">Download CV</button>
-    </nav>
-    <div class="hr">
-      <button class="cv" id="cvHead" type="button">Download CV</button>
-      <button id="theme" type="button" aria-label="Switch to dark mode">☾</button>
-      <button id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">☰</button>
-    </div>
-  </div>
-</header>
-
-<main id="top">
-  <div class="hero" id="home">
+  <header>
     <div class="wrap">
-      <div>
-        <p class="role"><span class="sr">Innovator, problem solver, team player, lifelong learner, detail-driven builder</span><span aria-hidden="true"><span class="kw">const </span><span class="id">mindset</span> = "<span class="str" id="typed">Innovator</span><span class="caret"></span>";</span></p>
-        <h1>Joshua Eldrick Mapagu</h1>
-        <p class="lead">BSIT student at National University. I build apps for everyday problems, from fuel prices to disaster relief.</p>
-        <div class="btns">
-          <a class="btn primary" href="#projects">View projects <span class="arr arr-d" aria-hidden="true">↓</span></a>
-          <a class="btn solid" href="#contact">Work with me <span class="arr arr-r" aria-hidden="true">→</span></a>
-        </div>
+      <a class="logo" href="#home">JM</a>
+      <nav aria-label="Main" id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#stack">Tech stack</a>
+        <a href="#contact">Contact</a>
+        <button class="cv" id="cvMenu" type="button">Download CV</button>
+      </nav>
+      <div class="hr">
+        <button class="cv" id="cvHead" type="button">Download CV</button>
+        <button id="theme" type="button" aria-label="Switch to dark mode">☾</button>
+        <button id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">☰</button>
       </div>
-      <div class="photo" tabindex="0" role="button" aria-pressed="false" aria-label="Profile photo. Hover to preview the second picture, click to lock or unlock it.">
-        <div class="frame">
-          <img class="p1" id="photo1" alt="Joshua Eldrick Mapagu">
-          <img class="p2" id="photo2" alt="" aria-hidden="true">
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero" id="home">
+      <div class="wrap">
+        <div>
+          <p class="role"><span class="sr">Innovator, problem solver, team player, lifelong learner, detail-driven
+              builder</span><span aria-hidden="true"><span class="kw">const </span><span class="id">mindset</span> =
+              "<span class="str" id="typed">Innovator</span><span class="caret"></span>";</span></p>
+          <h1>Joshua Eldrick Mapagu</h1>
+          <p class="lead">BSIT student at National University. I build apps for everyday problems, from fuel prices to
+            disaster relief.</p>
+          <div class="btns">
+            <a class="btn primary" href="#projects">View projects <span class="arr arr-d"
+                aria-hidden="true">↓</span></a>
+            <a class="btn solid" href="#contact">Work with me <span class="arr arr-r" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="photo" tabindex="0" role="button" aria-pressed="false"
+          aria-label="Profile photo. Hover to preview the second picture, click to lock or unlock it.">
+          <div class="frame">
+            <img class="p1" id="photo1" alt="Joshua Eldrick Mapagu">
+            <img class="p2" id="photo2" alt="" aria-hidden="true">
+          </div>
         </div>
       </div>
     </div>
-  </div>
 
-  <div class="marquee" aria-label="Tech stack"><div class="track" id="track"></div></div>
-  <div class="stackbar"><button class="btn ghost" type="button" id="stackBtn" aria-expanded="false" aria-controls="stackCol"><span id="stackLbl">See full tech stack</span> <span class="arr arr-d" aria-hidden="true">↓</span></button></div>
-  <section id="stack">
-    <div class="collapse" id="stackCol"><div class="inner"><div class="wrap"><div class="box">
-      <div class="head"><h2>Tech stack</h2><button class="nb" type="button" id="stackClose" aria-label="Close tech stack">✕</button></div>
-      <div class="cats" id="cats"></div>
-    </div></div></div></div>
-  </section>
-
-  <section id="about">
-    <div class="wrap"><div class="box abox">
-      <div>
-        <h2>About me</h2>
-        <div class="txt">
-          <p>I study mobile and web application development at National University, and I like projects that solve a concrete problem for real people.</p>
-          <p>On team projects I take the <strong>backend and project management</strong> side: designing the API, keeping the data tidy, and keeping the team on schedule.</p>
-        </div>
-      </div>
-      <div>
-        <h2>Education</h2>
-        <div class="item">
-          <h3>National University</h3>
-          <p class="when">BSIT, Mobile and Web Application</p>
-          <p>College of Computing and Information Technologies</p>
-        </div>
-      </div>
-      <div class="ach" id="achievements">
-        <h2>Achievements</h2>
-        <p class="lead2">What I did in school, and what it means for real projects.</p>
-        <div class="ph"><span>In school</span><span></span><span>In the real world</span></div>
-        <div class="pair">
-          <div data-l="In school"><h3>Backend and project manager, PetroVision</h3><p>Five-person team for the Systems Integration final project, submitted October 2026.</p></div>
-          <span class="ar" aria-hidden="true">→</span>
-          <div data-l="In the real world"><h3>Lead a team to a deadline</h3><p>Planning, splitting tasks and clear documentation.</p></div>
-        </div>
-        <div class="pair">
-          <div data-l="In school"><h3>Designed APIs and system architecture</h3><p>Layered architecture with hub-and-spoke integration across mobile, web and cloud.</p></div>
-          <span class="ar" aria-hidden="true">→</span>
-          <div data-l="In the real world"><h3>Connect apps and data reliably</h3><p>One backend serving mobile and web clients.</p></div>
-        </div>
-        <div class="pair">
-          <div data-l="In school"><h3>Wrote five full system proposals</h3><p>Features, architecture and scope for aDAGA, LigtasKonek, SakaySabay, a parking system and a dispatch system.</p></div>
-          <span class="ar" aria-hidden="true">→</span>
-          <div data-l="In the real world"><h3>Turn a messy problem into a plan</h3><p>Deciding what to build first and what to leave out.</p></div>
-        </div>
-      </div>
-    </div></div>
-  </section>
-
-  <section id="projects" class="big">
-    <div class="wrap wide"><div class="box">
-      <div class="head"><h2>Projects</h2><div class="ctl"><span class="count" aria-live="polite"></span><button class="nb" type="button" data-dir="-1" aria-label="Previous project">←</button><button class="nb" type="button" data-dir="1" aria-label="Next project">→</button></div></div>
-      <div class="car"><div class="slides" id="projSlides" tabindex="0" aria-label="Projects"></div></div>
-    </div></div>
-  </section>
-
-  <section id="certificates" class="big">
-    <div class="wrap wide"><div class="box">
-      <div class="head"><h2>Certificates</h2><div class="ctl"><span class="count" aria-live="polite"></span><button class="nb" type="button" data-dir="-1" aria-label="Previous certificate">←</button><button class="nb" type="button" data-dir="1" aria-label="Next certificate">→</button></div></div>
-      <div class="car"><div class="slides" id="certSlides" tabindex="0" aria-label="Certificates"></div></div>
-    </div></div>
-  </section>
-
-<section id="contact">
-    <div class="wrap endtop">
-      <div>
-        <h2>Contact me</h2>
-        <p>Email me what you’re building and when you need it. You can also message me on GitHub or LinkedIn.</p>
-      </div>
-      <div class="links">
-        <!-- Replace these three placeholders with your real details -->
-        <a href="mailto:joshuaeldrick@gmail.com">Email <span>joshuaeldrick@email.com</span></a>
-        <a href="https://github.com/mapagujoshua">GitHub <span>github.com/mapagujoshua</span></a>
-        <a href="https://www.linkedin.com/in/joshua-eldrick-mapagu-930507400/">LinkedIn <span>linkedin.com/in/joshua-eldrick-mapagu</span></a>
-        <button class="cv" id="cvContact" type="button">Download my CV <span>PDF</span></button>
-      </div>
+    <div class="marquee" aria-label="Tech stack">
+      <div class="track" id="track"></div>
     </div>
-  </section>
-</main>
+    <div class="stackbar"><button class="btn ghost" type="button" id="stackBtn" aria-expanded="false"
+        aria-controls="stackCol"><span id="stackLbl">See full tech stack</span> <span class="arr arr-d"
+          aria-hidden="true">↓</span></button></div>
+    <section id="stack">
+      <div class="collapse" id="stackCol">
+        <div class="inner">
+          <div class="wrap">
+            <div class="box">
+              <div class="head">
+                <h2>Tech stack</h2><button class="nb" type="button" id="stackClose"
+                  aria-label="Close tech stack">✕</button>
+              </div>
+              <div class="cats" id="cats"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<footer class="end">
-  <div>
-    <div class="wrap">
-      <p class="fn">Joshua Eldrick Mapagu</p>
-      <p class="fr">Mobile and web developer</p>
-      <nav class="fl" aria-label="Footer"><a href="#about">About</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a><a href="#home">Back to top</a></nav>
+    <section id="about">
+      <div class="wrap">
+        <div class="box abox">
+          <div>
+            <h2>About me</h2>
+            <div class="txt">
+              <p>I study mobile and web application development at National University, and I like projects that solve a
+                concrete problem for real people.</p>
+              <p>On team projects I take the <strong>backend and project management</strong> side: designing the API,
+                keeping the data tidy, and keeping the team on schedule.</p>
+            </div>
+          </div>
+          <div>
+            <h2>Education</h2>
+            <div class="item">
+              <h3>National University</h3>
+              <p class="when">BSIT, Mobile and Web Application</p>
+              <p>College of Computing and Information Technologies</p>
+            </div>
+          </div>
+          <div class="ach" id="achievements">
+            <h2>Achievements</h2>
+            <p class="lead2">What I did in school, and what it means for real projects.</p>
+            <div class="ph"><span>In school</span><span></span><span>In the real world</span></div>
+            <div class="pair">
+              <div data-l="In school">
+                <h3>Backend and project manager, PetroVision</h3>
+                <p>Five-person team for the Systems Integration final project, submitted October 2026.</p>
+              </div>
+              <span class="ar" aria-hidden="true">→</span>
+              <div data-l="In the real world">
+                <h3>Lead a team to a deadline</h3>
+                <p>Planning, splitting tasks and clear documentation.</p>
+              </div>
+            </div>
+            <div class="pair">
+              <div data-l="In school">
+                <h3>Designed APIs and system architecture</h3>
+                <p>Layered architecture with hub-and-spoke integration across mobile, web and cloud.</p>
+              </div>
+              <span class="ar" aria-hidden="true">→</span>
+              <div data-l="In the real world">
+                <h3>Connect apps and data reliably</h3>
+                <p>One backend serving mobile and web clients.</p>
+              </div>
+            </div>
+            <div class="pair">
+              <div data-l="In school">
+                <h3>Wrote five full system proposals</h3>
+                <p>Features, architecture and scope for aDAGA, LigtasKonek, SakaySabay, a parking system and a dispatch
+                  system.</p>
+              </div>
+              <span class="ar" aria-hidden="true">→</span>
+              <div data-l="In the real world">
+                <h3>Turn a messy problem into a plan</h3>
+                <p>Deciding what to build first and what to leave out.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="big">
+      <div class="wrap wide">
+        <div class="box">
+          <div class="head">
+            <h2>Projects</h2>
+            <div class="ctl"><span class="count" aria-live="polite"></span><button class="nb" type="button"
+                data-dir="-1" aria-label="Previous project">←</button><button class="nb" type="button" data-dir="1"
+                aria-label="Next project">→</button></div>
+          </div>
+          <div class="car">
+            <div class="slides" id="projSlides" tabindex="0" aria-label="Projects"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certificates" class="big">
+      <div class="wrap wide">
+        <div class="box">
+          <div class="head">
+            <h2>Certificates</h2>
+            <div class="ctl"><span class="count" aria-live="polite"></span><button class="nb" type="button"
+                data-dir="-1" aria-label="Previous certificate">←</button><button class="nb" type="button" data-dir="1"
+                aria-label="Next certificate">→</button></div>
+          </div>
+          <div class="car">
+            <div class="slides" id="certSlides" tabindex="0" aria-label="Certificates"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap endtop">
+        <div>
+          <h2>Contact me</h2>
+          <p>Email me what you’re building and when you need it. You can also message me on GitHub or LinkedIn.</p>
+        </div>
+        <div class="links">
+          <!-- Replace these three placeholders with your real details -->
+          <a href="mailto:joshuaeldrick@gmail.com">Email <span>joshuaeldrick@email.com</span></a>
+          <a href="https://github.com/mapagujoshua">GitHub <span>github.com/mapagujoshua</span></a>
+          <a href="https://www.linkedin.com/in/joshua-eldrick-mapagu-930507400/">LinkedIn
+            <span>linkedin.com/in/joshua-eldrick-mapagu</span></a>
+          <button class="cv" id="cvContact" type="button">Download my CV <span>PDF</span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="end">
+    <div>
+      <div class="wrap">
+        <p class="fn">Joshua Eldrick Mapagu</p>
+        <p class="fr">Mobile and web developer</p>
+        <nav class="fl" aria-label="Footer"><a href="#about">About</a><a href="#projects">Projects</a><a
+            href="#certificates">Certificates</a><a href="#contact">Contact</a><a href="#home">Back to top</a></nav>
+      </div>
+      <svg class="mark mark1" viewBox="0 0 1000 150" role="img" aria-label="joshuamapagu">
+        <defs>
+          <linearGradient id="mg" x1="0" y1="0" x2="0" y2="1">
+            <stop class="w1" offset="0" stop-color="#ffffff" />
+            <stop class="w2" offset="1" stop-color="#b9a2ff" />
+          </linearGradient>
+        </defs><text x="8" y="112" textLength="984" lengthAdjust="spacingAndGlyphs" fill="url(#mg)">joshuamapagu</text>
+      </svg>
+      <svg class="mark mark2" viewBox="0 0 1000 520" role="img" aria-label="joshuamapagu">
+        <defs>
+          <linearGradient id="mg2" x1="0" y1="0" x2="0" y2="1">
+            <stop class="w1" offset="0" stop-color="#ffffff" />
+            <stop class="w2" offset="1" stop-color="#b9a2ff" />
+          </linearGradient>
+        </defs><text x="8" y="200" textLength="984" lengthAdjust="spacingAndGlyphs" fill="url(#mg2)">joshua</text><text
+          x="8" y="455" textLength="984" lengthAdjust="spacingAndGlyphs" fill="url(#mg2)">mapagu</text>
+      </svg>
+      <p class="fc">© 2026 Joshua Eldrick Mapagu. All rights reserved.</p>
     </div>
-    <svg class="mark mark1" viewBox="0 0 1000 150" role="img" aria-label="joshuamapagu"><defs><linearGradient id="mg" x1="0" y1="0" x2="0" y2="1"><stop class="w1" offset="0" stop-color="#ffffff"/><stop class="w2" offset="1" stop-color="#b9a2ff"/></linearGradient></defs><text x="8" y="112" textLength="984" lengthAdjust="spacingAndGlyphs" fill="url(#mg)">joshuamapagu</text></svg>
-    <svg class="mark mark2" viewBox="0 0 1000 520" role="img" aria-label="joshuamapagu"><defs><linearGradient id="mg2" x1="0" y1="0" x2="0" y2="1"><stop class="w1" offset="0" stop-color="#ffffff"/><stop class="w2" offset="1" stop-color="#b9a2ff"/></linearGradient></defs><text x="8" y="200" textLength="984" lengthAdjust="spacingAndGlyphs" fill="url(#mg2)">joshua</text><text x="8" y="455" textLength="984" lengthAdjust="spacingAndGlyphs" fill="url(#mg2)">mapagu</text></svg>
-    <p class="fc">© 2026 Joshua Eldrick Mapagu. All rights reserved.</p>
-  </div>
-</footer>
+  </footer>
 
-<div id="toast" role="status" aria-live="polite"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
 
-<dialog id="dlg" aria-labelledby="dlgT">
-  <button class="nb dialog-close" type="button" aria-label="Close details"><span aria-hidden="true">✕</span></button>
-  <div class="pv" id="dlgPv"></div>
-  <div class="sb"><p class="st" id="dlgS"></p><h3 id="dlgT"></h3><p class="ds" id="dlgD"></p><div class="tg" id="dlgG"></div><a class="btn primary cert-link" id="dlgCertificateLink" target="_blank" rel="noopener" hidden>View link <span aria-hidden="true">↗</span></a></div>
-</dialog>
+  <dialog id="dlg" aria-labelledby="dlgT">
+    <button class="nb dialog-close" type="button" aria-label="Close details"><span aria-hidden="true">✕</span></button>
+    <div class="pv" id="dlgPv"></div>
+    <div class="sb">
+      <p class="st" id="dlgS"></p>
+      <h3 id="dlgT"></h3>
+      <p class="ds" id="dlgD"></p>
+      <div class="tg" id="dlgG"></div><a class="btn primary cert-link" id="dlgCertificateLink" target="_blank"
+        rel="noopener" hidden>View link <span aria-hidden="true">↗</span></a>
+    </div>
+  </dialog>
 
-<script src="js/script.js"></script>
+  <script src="js/script.js"></script>
 </body>
+
 </html>
